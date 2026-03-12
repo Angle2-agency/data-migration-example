@@ -9,10 +9,10 @@ The code is mostly striped for the obvious reasons, still allowing to showcase o
 
 ## File structure
 
-- legacy_migration.py main entry point, launch specified, parralel jobs in chunks
-- src/services/data_migration/data collection of classes responsible to collect data from the legacy systems
-- src/services/data_migration/handler collection of classes responsible to process source data and import to the new system
-- src/service/data_migration/schemas - data schemas
+- `legacy_migration.py` main entry point, launch specified, parralel jobs in chunks
+- `src/services/data_migration/data` collection of classes responsible to collect data from the legacy systems
+- `src/services/data_migration/handler` collection of classes responsible to process source data and import to the new system
+- `src/service/data_migration/schemas` - data schemas
 
 
 ### CLI interface
